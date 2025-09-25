@@ -50,3 +50,12 @@ DAG `workshop5` ประกอบด้วย Task ต่อไปนี้:
 
 Task `get_data_from_mysql` และ `get_conversion_rate` จะทำงานพร้อมกัน (in parallel) หลังจากนั้นผลลัพธ์จะถูกส่งไปให้ `merge_data` และสุดท้าย `gcs_to_bigquery` จะทำงานเพื่อโหลดข้อมูลเข้า BigQuery
 
+# Dashboard
+
+ตัวอย่าง Dashboard Customer Insight ที่ดึงข้อมูลจาก BigQuery
+
+![Alt text](images/2025-09-25_154520.png)
+
+![Alt text](images/2025-09-25_154604.png)
+
+Looker Studio Link (https://lookerstudio.google.com/u/2/reporting/d773b0e1-06f6-4fd3-a482-120143fd38f2/page/9GDYF)
